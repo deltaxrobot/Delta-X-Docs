@@ -102,9 +102,8 @@ The robot has a USB-B port and a UART port for communication. The USB-B port is 
 |-----------------------------|---------------------|
 |Length                       |500/1000mm (Short/Long)|
 |Width                        |120mm                |
-|Max speed                    |800 mm/s             |
-|Max accel                    |20000 mm/s2          |
-|Accuracy                     |±0.15 mm             |
+|Max speed                    |200 mm/s             |
+|Accuracy                     |±0.2 mm              |
 |Connection                   |USB to TTL           |
 |Control                      |G-CODES/Potentiometer|
 |Power supply                 |12VDC - 3A           |
